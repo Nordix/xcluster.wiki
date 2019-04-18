@@ -11,15 +11,16 @@ Then set the `__image` variable to point to the image and start. Example;
 export __image=/tmp/hd-k8s.img
 xc mkcdrom; xc start
 ```
+
 # K8s images
 
-Images for the "internal" K8s. This is built from scratch and lacks some features such as security. It is however very useful for developing functions in the networking area, for instance there is ipv6 support.
+Images for the "internal" K8s. It is built from scratch and lacks some features such as security. It is however very useful for developing functions in the networking area, for instance there is ipv6 support.
 
-## Basic image
+### Basic image
 
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
 
-This is a snap-shot build from the K8s "master" branch. It will be updated in unspecified intervals.
+This is a snap-shot build from the K8s "master" branch. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
 # K3s images
 
