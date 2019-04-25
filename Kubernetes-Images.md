@@ -36,6 +36,8 @@ Kubernetes 1.14.1
 
 The "standard" setup with ipv4 and flannel CNI-plugin. The `k3s-private-reg` ovl can be used for a local private docker registry.
 
+### Calico image
+
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k3s-calico.img.xz
 
 K3s with the [calico](http://www.projectcalico.org/) CNI-plugin. All images needed for startup are pre-loaded using the k3s [Ait-gap support](https://github.com/rancher/k3s#air-gap-support)
