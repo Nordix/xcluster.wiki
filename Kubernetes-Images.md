@@ -28,6 +28,11 @@ This is a snap-shot build from the K8s "master" branch. It will be updated in un
 
 Kubernetes 1.14.1
 
+### K8s with the dual-stack PR #73977 applied
+
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-pr73977.img.xz
+
+
 # K3s images
 
 ### Basic image
