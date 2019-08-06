@@ -37,6 +37,10 @@ but you can test dual-stack as described in ovl [k8s-dual-stack](https://github.
 
 * Xcluster release `v2.0`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.14.1.img.xz
 
+### 1.15.2
+
+* Xcluster release `v2.1`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.15.2.img.xz
+
 # K3s images
 
 ### Basic image
