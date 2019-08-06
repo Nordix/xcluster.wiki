@@ -21,9 +21,17 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 ### Default image
 
-* Xcluster version `latest`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
+* Xcluster version `v2.1`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
 
 This is a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
+
+At the moment this image includes k8s dual-stack PRs; [#79386](https://github.com/kubernetes/kubernetes/pull/79386) and [#80627](https://github.com/kubernetes/kubernetes/pull/80627). The k8s version is weird;
+```
+# kubectl version
+Client Version: version.Info{Major:"", Minor:"", GitVersion:"v0.0.0-master+$Format:%h$", GitCommit:"077e444c8c32014d62ef380e63336940c4036684", GitTreeState:"clean", BuildDate:"2019-08-06T08:06:16Z", GoVersion:"go1.12.5", Compiler:"gc", Platform:"linux/amd64"}
+```
+but you can test dual-stack as described in ovl [k8s-dual-stack](https://github.com/Nordix/xcluster/blob/master/ovl/k8s-dual-stack/README.md)
+
 
 ### 1.14.1
 
