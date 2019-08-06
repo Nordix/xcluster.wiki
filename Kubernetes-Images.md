@@ -20,18 +20,13 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
 
-This is a snap-shot build from the K8s "master" branch. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
+This is a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
 ### 1.14.1
 
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.14.1.img.xz
 
 Kubernetes 1.14.1
-
-### K8s with the dual-stack PR #73977 applied
-
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-pr73977.img.xz
-
 
 # K3s images
 
