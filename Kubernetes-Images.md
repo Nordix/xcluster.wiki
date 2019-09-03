@@ -25,7 +25,7 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 This is a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
-At the moment this image k8s dual-stack scheduled for release in 1.16. You can test dual-stack as described in ovl [k8s-dual-stack](https://github.com/Nordix/xcluster/blob/master/ovl/k8s-dual-stack/README.md)
+This image is dual-stack enabled. K8s dual-stack is scheduled for release in 1.16.
 
 ### 1.14.1
 
