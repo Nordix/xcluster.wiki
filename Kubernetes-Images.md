@@ -25,7 +25,7 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 This is a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
-At the moment this is a v1.16.0-rc.1 image with dual-stack enabled.
+At the moment this is a v1.16.0-rc.1 image with dual-stack support.
 
 ### 1.14.1
 
