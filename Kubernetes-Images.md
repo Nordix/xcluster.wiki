@@ -37,7 +37,13 @@ At the moment this is a v1.16.0 image
 
 ### 1.15.2
 
-* Xcluster release `v2.1-`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.15.2.img.xz
+* Xcluster release `v2.1-v2.2`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.15.2.img.xz
+
+# k8s-xcluster images
+
+[K8s-xcluster](https://github.com/Nordix/xcluster/tree/master/ovl/k8s-xcluster) provides a way of using `xcluster` with different CNI-plugins.
+
+* Xcluster release `v2.3`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster.img.xz
 
 # K3s images
 
