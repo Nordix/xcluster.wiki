@@ -12,7 +12,7 @@ export __image=/tmp/hd-k8s.img
 xc mkcdrom; xc start
 ```
 
-The images contains kernel modules for a specific kernel version and this must match the version of the kernel used in `xcluster`. This creates a (most unfortunate) relation between the images and the `xcluster` release. The "Default image" can only be used on the latest `xcluster` release. For other images the xcluster release version is specified.
+The images contains kernel modules for a specific kernel version and this must match the version of the kernel used in `xcluster`. This creates a (most unfortunate) relation between the images and the `xcluster` release. The "Default image" can only be used on the latest `xcluster` release. For other images the xcluster release version is specified. There may also be a link to a `bzImage` that matches the image.
 
 
 # K8s images
@@ -23,9 +23,13 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 * Xcluster version `v2.3`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
 
-This is a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
+This may be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
 At the moment this is a v1.16.0 image
+
+### 1.16.2
+
+* Xcluster release `v2.3` ([bzImage-5.3.0](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/kernels/bzImage-5.3.0)); http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.16.0.img.xz
 
 ### 1.16.0
 
