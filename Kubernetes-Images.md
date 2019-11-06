@@ -29,7 +29,7 @@ At the moment this is a v1.16.0 image
 
 ### 1.16.2
 
-* Xcluster release `v2.3` ([bzImage-5.3.0](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/kernels/bzImage-5.3.0)); http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.16.0.img.xz
+* Xcluster release `v2.3` ([bzImage-5.3.0](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/kernels/bzImage-5.3.0)); http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.16.2.img.xz
 
 ### 1.16.0
 
