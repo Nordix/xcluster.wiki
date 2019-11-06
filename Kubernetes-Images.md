@@ -1,5 +1,9 @@
 Links and descriptions for Kubernetes images to be used with `xcluster`
 
+# NOTE
+
+K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
+
 # Usage
 
 Download and uncompress an image. Example;
@@ -25,7 +29,7 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 This may be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
-At the moment this is a v1.16.0 image
+Current k8s version; v1.18.0-alpha.0.316+f35a92ccf802c4
 
 ### 1.16.2
 
