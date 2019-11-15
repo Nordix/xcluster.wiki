@@ -25,11 +25,11 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 ### Default image
 
-* Xcluster version `v2.3`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
+* Xcluster version `v2.3-`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
 
 This may be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
-Current k8s version; v1.18.0-alpha.0.316+f35a92ccf802c4
+Current k8s version; v1.17.0-beta.1
 
 ### 1.16.2
 
