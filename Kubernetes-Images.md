@@ -30,7 +30,7 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 This may be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
-Current k8s version; v1.17.0
+Versions: K8s v1.17.0, kernel linux-5.3
 
 This image includes the "metric-server" which make `kubectl top` work but please see the note about `helm` above.
 
