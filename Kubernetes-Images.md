@@ -2,7 +2,8 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 
 # NOTE
 
-K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
+* K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
+* When the `metrics-server` is included helm will fail if the metrics-server is not yet ready.
 
 # Usage
 
@@ -29,9 +30,9 @@ Images for the "internal" K8s. It is built from scratch and lacks some features 
 
 This may be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals. This image (a similar one that is) was included in the `xcluster` releases <v2.0.
 
-Current k8s version; v1.17.0-rc.2
+Current k8s version; v1.17.0
 
-New in this image is the "metric-server" which make `kubectl top` work
+This image includes the "metric-server" which make `kubectl top` work but please see the note about `helm` above.
 
 ### 1.16.2
 
