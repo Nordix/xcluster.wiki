@@ -3,7 +3,7 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 # NOTE
 
 * K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
-* When the `metrics-server` is included helm will fail if the metrics-server is not yet ready. Example;
+* When the `metrics-server` is included helm will fail if the metrics-server is not yet ready. Check with;
 ```
 kubectl get apiservice v1beta1.metrics.k8s.io -o json | jq -r .status.conditions[].status 2>&1 | grep -q True
 ```
