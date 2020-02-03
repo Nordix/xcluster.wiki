@@ -3,9 +3,10 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 # NOTE
 
 * K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
-* When the `metrics-server` is included helm will fail if the metrics-server is not yet ready. Check with;
+* When the `metrics-server` is included helm will fail if the metrics-server is not yet ready. Check/wait with;
 ```
 kubectl get apiservice v1beta1.metrics.k8s.io -o json | jq -r .status.conditions[].status 2>&1 | grep -q True
+kubectl wait -A --timeout=150s --for condition=Ready --all pods
 ```
 
 # Usage
@@ -36,6 +37,10 @@ This may be a snap-shot build from the K8s "master" branch possibly with assorte
 Versions: K8s v1.17.0, kernel linux-5.3
 
 This image includes the "metric-server" which make `kubectl top` work but please see the note about `helm` above.
+
+### v1.17.2
+
+* Xcluster release `v2.5-`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz
 
 ### 1.16.2
 
