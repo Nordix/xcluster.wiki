@@ -38,6 +38,12 @@ Versions: K8s v1.17.0, kernel linux-5.3
 
 This image includes the "metric-server" which make `kubectl top` work but please see the note about `helm` above.
 
+### v1.18.0-beta.1
+
+* Xcluster release `v3.x`;http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.0-beta.1.img.xz
+
+This image *requires* an `xcluster` version >=v3.0.0. This because K8s v1.18 must have "hugetlb" enabled in the kernel and that is not enabled in xcluster < v3.0.0.
+
 ### v1.17.2
 
 * Xcluster release `v2.5-`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz
