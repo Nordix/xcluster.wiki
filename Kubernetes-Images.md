@@ -36,11 +36,17 @@ This may be a snap-shot build from the K8s "master" branch possibly with assorte
 
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.0-beta.1.img.xz
 
+Dual-stack with proxy-mode=iptables works with this version.
+
+### v1.17.3
+
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.3.img.xz
+
 ### v1.17.2
 
 **NOTE**; Single-stack ipv4 is default in this image.
 
-* Xcluster release `v2.5-3.x`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz
 
 ## k8s-xcluster images
 
