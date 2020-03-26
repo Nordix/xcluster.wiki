@@ -34,9 +34,9 @@ This may be a snap-shot build from the K8s "master" branch possibly with assorte
 
 Version; `v1.19.0-alpha.0.721+f8ff8f44206ff4`
 
-### v1.18.0-beta.1
+### v1.18.0
 
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.0-beta.1.img.xz
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.0.img.xz
 
 Dual-stack with proxy-mode=iptables works with this version.
 
