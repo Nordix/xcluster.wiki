@@ -45,16 +45,20 @@ Version; `v1.19.0-alpha.0.721+f8ff8f44206ff4`
 
 ### Versioned images
 
+Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
+
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.3.img.xz
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.3.img.xz
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.0.img.xz
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.3.img.xz
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz (single-stack ipv4)
+* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.10.img.xz
+* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.10.img.xz
 
 ## Older images
 
 **NOTE**; K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
 
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz (single-stack ipv4)
 * Xcluster release `v2.3`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.16.2.img.xz
 * Xcluster release `v2.3`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.16.0.img.xz
 * Xcluster release `v2.1-v2.2`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.15.2.img.xz
