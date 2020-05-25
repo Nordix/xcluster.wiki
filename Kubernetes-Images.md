@@ -35,13 +35,14 @@ The first include the xcluster-internal CNI-plugin. It works out-of-the-box but 
 
 The second used [ovl/k8s-xcluster](https://github.com/Nordix/xcluster/tree/master/ovl/k8s-xcluster) where the "master" is not a part of the cluster. Here the CNI-plugin is not included and must be specified.
 
-### Default image
+### Default images
 
-This may be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. It will be updated in unspecified intervals.
+May be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. Will be updated in unspecified intervals.
 
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster.img.xz
 
-Version; `v1.19.0-alpha.0.721+f8ff8f44206ff4`
+Version; `v1.19.0-beta.0.150+779f875243833e`
 
 ### Versioned images
 
