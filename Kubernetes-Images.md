@@ -49,7 +49,7 @@ Version; `v1.19.0-alpha.0.721+f8ff8f44206ff4`
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.3.img.xz
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.0.img.xz
 * http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.3.img.xz
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz **NOTE**; Single-stack ipv4 is default in this image.
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.2.img.xz (single-stack ipv4)
 
 ## Older images
 
