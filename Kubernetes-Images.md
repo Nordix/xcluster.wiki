@@ -53,9 +53,6 @@ Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.6.img.xz
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.6.img.xz
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.10.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.10.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.15.12.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.15.12.img.xz
 
 ## Older images
 
