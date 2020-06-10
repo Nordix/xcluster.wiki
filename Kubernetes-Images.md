@@ -61,4 +61,5 @@ Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 
 **NOTE**; K8s images <v1.16.2 suffers from a CoreDNS problem; queries from a POD on the same node as the `coredns` pod fails.
 
+* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.10.13.img.xz
 * Xcluster release `v2.0`; http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.14.1.img.xz
