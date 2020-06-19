@@ -44,18 +44,21 @@ May be a snap-shot build from the K8s "master" branch possibly with assorted PRs
 
 Version; `v1.19.0-beta.0.150+779f875243833e`
 
-### Versioned images
-
-Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
+## Alpha/beta/rc images for the next K8s version
 
 * [hd-k8s-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-beta.2.img.xz)
 * [hd-k8s-xcluster-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-beta.2.img.xz)
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.3.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.3.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.6.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.6.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.10.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.10.img.xz
+
+## Images for supported K8s versions
+
+Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
+
+* [hd-k8s-v1.18.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.3.img.xz)
+* [hd-k8s-xcluster-v1.18.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.3.img.xz)
+* [hd-k8s-v1.17.6.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.6.img.xz)
+* [hd-k8s-xcluster-v1.17.6.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.6.img.xz)
+* [hd-k8s-v1.16.10.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.10.img.xz)
+* [hd-k8s-xcluster-v1.16.10.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.10.img.xz)
 
 ## Older images
 
