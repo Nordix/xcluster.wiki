@@ -48,8 +48,8 @@ Version; `v1.19.0-beta.0.150+779f875243833e`
 
 Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-beta.0.img.xz
-* https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-beta.0.img.xz
+* [hd-k8s-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-beta.2.img.xz)
+* [hd-k8s-xcluster-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-beta.2.img.xz)
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.3.img.xz
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.3.img.xz
 * https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.6.img.xz
