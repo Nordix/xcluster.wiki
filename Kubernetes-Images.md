@@ -39,8 +39,8 @@ The second used [ovl/k8s-xcluster](https://github.com/Nordix/xcluster/tree/maste
 
 May be a snap-shot build from the K8s "master" branch possibly with assorted PRs applied. Will be updated in unspecified intervals.
 
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster.img.xz
+* [hd-k8s.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz)
+* [hd-k8s-xcluster.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster.img.xz)
 
 Version; `v1.19.0-beta.0.150+779f875243833e`
 
@@ -62,6 +62,6 @@ Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 
 ## Older images
 
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.10.13.img.xz
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.12.10.img.xz
-* http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.14.1.img.xz (queries from a POD on the same node as the `coredns` pod fails)
+* [hd-k8s-v1.10.13.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.10.13.img.xz)
+* [hd-k8s-v1.12.10.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.12.10.img.xz)
+* [hd-k8s-1.14.1.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.14.1.img.xz) (queries from a POD on the same node as the `coredns` pod fails)
