@@ -48,8 +48,10 @@ Version; `v1.19.0-beta.0.150+779f875243833e`
 
 ## Alpha/beta/rc images for the next K8s version
 
-* [hd-k8s-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-beta.2.img.xz)
-* [hd-k8s-xcluster-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-beta.2.img.xz)
+Requires `xcluster` >= v5.0.0 (for seccomp)
+
+* [hd-k8s-v1.19.0-rc.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-rc.4.img.xz)
+* [hd-k8s-xcluster-v1.19.0-rc.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-rc.4.img.xz)
 
 ## Images for supported K8s versions without seccomp
 
