@@ -2,6 +2,8 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 
 # NOTE
 
+* K8s images >= v1.19 *requires* an `xcluster` version >=v5.0.0. This because K8s v1.19 must have "seccomp" enabled in the kernel. Older images will **not** work with >=v5.0.0 unless a kernel without seccomp is specified.
+
 * From `xcluster v4.x` K8s dual-stack is default.
 
 * When the `metrics-server` is included helm will fail if the metrics-server is not yet ready. Check/wait with;
