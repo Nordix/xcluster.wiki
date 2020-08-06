@@ -51,7 +51,12 @@ Version; `v1.19.0-beta.0.150+779f875243833e`
 * [hd-k8s-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-beta.2.img.xz)
 * [hd-k8s-xcluster-v1.19.0-beta.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-beta.2.img.xz)
 
-## Images for supported K8s versions
+## Images for supported K8s versions without seccomp
+
+For `xcluster` >= v5.0.0 you must use a kernel without seccomp when using these images;
+```
+export __kver=linux-5.7.6
+```
 
 Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 
