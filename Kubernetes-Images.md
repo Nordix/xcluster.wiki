@@ -50,13 +50,14 @@ The current snap-shot is from the development branch for dual-stack phase.3 ([PR
 
 Requires `xcluster` >= v5.0.0 (for seccomp)
 
-* [hd-k8s-v1.19.0-rc.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0-rc.4.img.xz)
-* [hd-k8s-xcluster-v1.19.0-rc.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0-rc.4.img.xz)
+(none at the moment)
 
 ## Images for supported K8s versions
 
 Use `xcluster` >= v5.0.0 since the kernel must have "seccomp".
 
+* [hd-k8s-v1.19.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0.img.xz)
+* [hd-k8s-xcluster-v1.19.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.0.img.xz)
 * [hd-k8s-v1.18.8.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.8.img.xz)
 * [hd-k8s-xcluster-v1.18.8.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.8.img.xz)
 
@@ -73,8 +74,7 @@ Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 * [hd-k8s-xcluster-v1.18.5.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.5.img.xz)
 * [hd-k8s-v1.17.7.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.7.img.xz)
 * [hd-k8s-xcluster-v1.17.7.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.7.img.xz)
-* [hd-k8s-v1.16.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.11.img.xz)
-* [hd-k8s-xcluster-v1.16.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.11.img.xz)
+
 
 #### Older builds
 
@@ -84,7 +84,8 @@ Images <v1.17.0 are single-stack ipv4 newer are dual-stack.
 * [hd-k8s-xcluster-v1.18.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.3.img.xz)
 * [hd-k8s-v1.17.6.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.6.img.xz)
 * [hd-k8s-xcluster-v1.17.6.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.6.img.xz)
-* [hd-k8s-v1.16.10.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.10.img.xz)
+* [hd-k8s-v1.16.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.11.img.xz)
+* [hd-k8s-xcluster-v1.16.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.11.img.xz)* [hd-k8s-v1.16.10.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.10.img.xz)
 * [hd-k8s-xcluster-v1.16.10.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.10.img.xz)
 
 
