@@ -56,6 +56,8 @@ Requires `xcluster` >= v5.0.0 (for seccomp)
 
 Use `xcluster` >= v5.0.0 since the kernel must have "seccomp".
 
+* [hd-k8s-v1.19.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.2.img.xz)
+* [hd-k8s-xcluster-v1.19.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.2.img.xz)
 * [hd-k8s-v1.19.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.1.img.xz)
 * [hd-k8s-xcluster-v1.19.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.1.img.xz)
 * [hd-k8s-v1.19.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0.img.xz)
