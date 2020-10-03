@@ -55,8 +55,17 @@ The current snap-shot is from the development branch for dual-stack phase.3 ([PR
 
 Use `xcluster` >= v5.0.0 since the kernel must have "seccomp".
 
+#### Latest
+
 * [hd-k8s-v1.19.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.2.img.xz)
 * [hd-k8s-xcluster-v1.19.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.2.img.xz)
+* [hd-k8s-v1.18.9.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.9.img.xz)
+* [hd-k8s-xcluster-v1.18.9.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.9.img.xz)
+* [hd-k8s-v1.17.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.12.img.xz)
+* [hd-k8s-xcluster-v1.17.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.12.img.xz)
+
+#### Older
+
 * [hd-k8s-v1.19.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.1.img.xz)
 * [hd-k8s-xcluster-v1.19.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.1.img.xz)
 * [hd-k8s-v1.19.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.0.img.xz)
