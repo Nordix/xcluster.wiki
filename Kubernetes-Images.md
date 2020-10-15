@@ -48,8 +48,8 @@ The current snap-shot is from the development branch for dual-stack phase.3 ([PR
 
 ## Alpha/beta/rc images for the next K8s version
 
-* [hd-k8s-v1.20.0-alpha.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-alpha.1.img.xz)
-* [hd-k8s-xcluster-v1.20.0-alpha.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-alpha.1.img.xz)
+* [hd-k8s-v1.20.0-alpha.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-alpha.2.img.xz)
+* [hd-k8s-xcluster-v1.20.0-alpha.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-alpha.2.img.xz)
 
 ## Images for supported K8s versions
 
