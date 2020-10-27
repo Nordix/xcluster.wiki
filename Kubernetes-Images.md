@@ -44,7 +44,9 @@ A snap-shot build from the K8s "master" branch possibly with assorted PRs applie
 * [hd-k8s.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz)
 * [hd-k8s-xcluster.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster.img.xz)
 
-The current snap-shot is from the development branch for dual-stack phase.3 ([PR](https://github.com/kubernetes/kubernetes/pull/91824)). For a more main stream image choose "v1.19.2" below. The version is somewhat odd; `v0.0.0-master+$Format:%h$`.
+Current version `v1.20.0-alpha.3.158+68f6b09e807917` which includes dual-stack phase.3.
+
+For a more main-stream image choose an image for supported K8s versions below.
 
 ## Alpha/beta/rc images for the next K8s version
 
