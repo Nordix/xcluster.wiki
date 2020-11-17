@@ -2,7 +2,7 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 
 # NOTE
 
-* K8s images > v1.19 *requires* an `xcluster` version >=v5.4.0. Because the unsecure API access (http) is finally obsolete. Https and a secret token ("kallekula") must be used.
+* K8s images > v1.19 *requires* an `xcluster` version >=v5.4.0. Because the unsecure API access (http) is finally obsolete in v1.20.0. Https and a secret token ("kallekula") must be used.
 
 * K8s images >= v1.19 *requires* an `xcluster` version >=v5.0.0. This because K8s v1.19 must have "seccomp" enabled in the kernel. Older images will **not** work with >=v5.0.0 unless a kernel without seccomp is specified.
 
