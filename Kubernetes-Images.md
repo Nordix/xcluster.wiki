@@ -2,6 +2,8 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 
 # NOTE
 
+* K8s images > v1.19 *requires* an `xcluster` version >=v5.4.0. Because the unsecure API access (http) is finally obsolete. Https and a secret token ("kallekula") must be used.
+
 * K8s images >= v1.19 *requires* an `xcluster` version >=v5.0.0. This because K8s v1.19 must have "seccomp" enabled in the kernel. Older images will **not** work with >=v5.0.0 unless a kernel without seccomp is specified.
 
 * From `xcluster v4.x` K8s dual-stack is default.
@@ -50,10 +52,10 @@ For a more main-stream image choose an image for supported K8s versions below.
 
 ## Alpha/beta/rc images for the next K8s version
 
-Includes dual-stack phase.3
+Includes dual-stack phase.3. **Requires xcluster >= v5.4.0** for the sercure API access.
 
-* [hd-k8s-v1.20.0-beta.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-beta.0.img.xz)
-* [hd-k8s-xcluster-v1.20.0-beta.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-beta.0.img.xz)
+* [hd-k8s-v1.20.0-beta.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-beta.0.img.xz)
+* [hd-k8s-xcluster-v1.20.0-beta.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-beta.0.img.xz)
 
 ## Images for supported K8s versions
 
@@ -61,15 +63,19 @@ Use `xcluster` >= v5.0.0 since the kernel must have "seccomp".
 
 #### Latest
 
+* [hd-k8s-v1.19.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.4.img.xz)
+* [hd-k8s-xcluster-v1.19.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.4.img.xz)
+* [hd-k8s-v1.18.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.12.img.xz)
+* [hd-k8s-xcluster-v1.18.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.12.img.xz)
+
+#### Older
+
 * [hd-k8s-v1.19.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.3.img.xz)
 * [hd-k8s-xcluster-v1.19.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.3.img.xz)
 * [hd-k8s-v1.18.9.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.9.img.xz)
 * [hd-k8s-xcluster-v1.18.9.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.9.img.xz)
 * [hd-k8s-v1.17.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.12.img.xz)
 * [hd-k8s-xcluster-v1.17.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.12.img.xz)
-
-#### Older
-
 * [hd-k8s-v1.19.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.2.img.xz)
 * [hd-k8s-xcluster-v1.19.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.2.img.xz)
 * [hd-k8s-v1.19.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.1.img.xz)
