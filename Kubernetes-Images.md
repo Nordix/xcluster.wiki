@@ -54,8 +54,8 @@ For a more main-stream image choose an image for supported K8s versions below.
 
 Includes dual-stack phase.3. **Requires xcluster >= v5.4.0** for the sercure API access.
 
-* [hd-k8s-v1.20.0-beta.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-beta.0.img.xz)
-* [hd-k8s-xcluster-v1.20.0-beta.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-beta.0.img.xz)
+* [hd-k8s-v1.20.0-rc.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-rc.0.img.xz)
+* [hd-k8s-xcluster-v1.20.0-rc.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-rc.0.img.xz)
 
 ## Images for supported K8s versions
 
