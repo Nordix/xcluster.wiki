@@ -52,10 +52,7 @@ For a more main-stream image choose an image for supported K8s versions below.
 
 ## Alpha/beta/rc images for the next K8s version
 
-Includes dual-stack phase.3. **Requires xcluster >= v5.4.0** for the sercure API access.
-
-* [hd-k8s-v1.20.0-rc.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0-rc.0.img.xz)
-* [hd-k8s-xcluster-v1.20.0-rc.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0-rc.0.img.xz)
+No images at the moment.
 
 ## Images for supported K8s versions
 
@@ -63,6 +60,8 @@ Use `xcluster` >= v5.0.0 since the kernel must have "seccomp".
 
 #### Latest
 
+* [hd-k8s-v1.20.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0.img.xz)
+* [hd-k8s-xcluster-v1.20.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0.img.xz)
 * [hd-k8s-v1.19.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.4.img.xz)
 * [hd-k8s-xcluster-v1.19.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.4.img.xz)
 * [hd-k8s-v1.18.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.12.img.xz)
