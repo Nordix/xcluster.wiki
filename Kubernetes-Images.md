@@ -58,15 +58,21 @@ No images at the moment.
 
 #### Latest
 
+* [hd-k8s-v1.20.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.1.img.xz)
+* [hd-k8s-xcluster-v1.20.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.1.img.xz)
+* [hd-k8s-v1.19.6.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.6.img.xz)
+* [hd-k8s-xcluster-v1.19.6.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.6.img.xz)
+* [hd-k8s-v1.18.14.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.14.img.xz)
+* [hd-k8s-xcluster-v1.18.14.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.14.img.xz)
+
+#### Older
+
 * [hd-k8s-v1.20.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.0.img.xz)
 * [hd-k8s-xcluster-v1.20.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.0.img.xz)
 * [hd-k8s-v1.19.5.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.5.img.xz)
 * [hd-k8s-xcluster-v1.19.5.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.5.img.xz)
 * [hd-k8s-v1.18.13.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.13.img.xz)
 * [hd-k8s-xcluster-v1.18.13.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.13.img.xz)
-
-#### Older
-
 * [hd-k8s-v1.19.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.4.img.xz)
 * [hd-k8s-xcluster-v1.19.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.4.img.xz)
 * [hd-k8s-v1.18.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.12.img.xz)
