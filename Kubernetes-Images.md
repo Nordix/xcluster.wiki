@@ -80,6 +80,8 @@ For a more main-stream image choose an image for supported K8s versions below.
 
 ## Older K8s versions
 
+* [hd-k8s-v1.17.17.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.17.img.xz)
+* [hd-k8s-xcluster-v1.17.17.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.17.img.xz)
 * [hd-k8s-v1.17.15.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.15.img.xz)
 * [hd-k8s-xcluster-v1.17.15.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.15.img.xz)
 
