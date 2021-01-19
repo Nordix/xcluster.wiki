@@ -46,8 +46,6 @@ A snap-shot build from the K8s "master" branch possibly with assorted PRs applie
 * [hd-k8s.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s.img.xz)
 * [hd-k8s-xcluster.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster.img.xz)
 
-**Requires xcluster >= v5.4.0** for the sercure API access.
-
 For a more main-stream image choose an image for supported K8s versions below.
 
 ## Alpha/beta/rc images for the next K8s version
