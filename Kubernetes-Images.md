@@ -83,13 +83,3 @@ N/A
 * [hd-k8s-v1.17.17.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.17.17.img.xz)
 * [hd-k8s-xcluster-v1.17.17.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.17.17.img.xz)
 
-For `xcluster` >= v5.0.0 you must use a kernel without seccomp when using these images;
-```
-export __kver=linux-5.7.6
-```
-
-* [hd-k8s-v1.16.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.16.11.img.xz)
-* [hd-k8s-xcluster-v1.16.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.16.11.img.xz)
-* [hd-k8s-v1.10.13.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.10.13.img.xz)
-* [hd-k8s-v1.12.10.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.12.10.img.xz)
-* [hd-k8s-1.14.1.img.xz](http://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-1.14.1.img.xz) (queries from a POD on the same node as the `coredns` pod fails)
