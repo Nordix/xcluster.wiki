@@ -50,7 +50,8 @@ For a more main-stream image choose an image for supported K8s versions below.
 
 ## Alpha/beta/rc images for the next K8s version
 
-N/A
+* [hd-k8s-v1.23.0-alpha.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.23.0-alpha.2.img.xz)
+* [hd-k8s-xcluster-v1.23.0-alpha.2.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.23.0-alpha.2.img.xz)
 
 ## Images for supported K8s versions
 
