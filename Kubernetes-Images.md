@@ -62,10 +62,6 @@ N/A
 * [hd-k8s-xcluster-v1.22.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.22.4.img.xz)
 * [hd-k8s-v1.21.5.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.21.5.img.xz)
 * [hd-k8s-xcluster-v1.21.5.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.21.5.img.xz)
-* [hd-k8s-v1.20.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.11.img.xz)
-* [hd-k8s-xcluster-v1.20.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.11.img.xz)
-* [hd-k8s-v1.19.13.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.13.img.xz)
-* [hd-k8s-xcluster-v1.19.13.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.13.img.xz)
 
 #### Older
 
@@ -73,13 +69,13 @@ N/A
 * [hd-k8s-xcluster-v1.22.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.22.3.img.xz)
 * [hd-k8s-v1.21.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.21.4.img.xz)
 * [hd-k8s-xcluster-v1.21.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.21.4.img.xz)
-* [hd-k8s-v1.20.9.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.9.img.xz)
-* [hd-k8s-xcluster-v1.20.9.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.9.img.xz)
-* [hd-k8s-v1.19.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.12.img.xz)
-* [hd-k8s-xcluster-v1.19.12.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.12.img.xz)
 
 ## Older K8s versions
 
+* [hd-k8s-v1.20.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.20.11.img.xz)
+* [hd-k8s-xcluster-v1.20.11.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.20.11.img.xz)
+* [hd-k8s-v1.19.13.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.19.13.img.xz)
+* [hd-k8s-xcluster-v1.19.13.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.19.13.img.xz)
 * [hd-k8s-v1.18.19.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.18.19.img.xz)
 * [hd-k8s-xcluster-v1.18.19.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.18.19.img.xz)
 
