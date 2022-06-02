@@ -2,19 +2,7 @@ Links and descriptions for Kubernetes images to be used with `xcluster`
 
 # NOTE
 
-* K8s images > v1.19 *requires* an `xcluster` version >=v5.4.0. Because the unsecure API access (http) is finally obsolete in v1.20.0. Https and a secret token ("kallekula") must be used.
-
-* K8s images >= v1.19 *requires* an `xcluster` version >=v5.0.0. This because K8s v1.19 must have "seccomp" enabled in the kernel. Older images will **not** work with >=v5.0.0 unless a kernel without seccomp is specified.
-
-* From `xcluster v4.x` K8s dual-stack is default.
-
-* When the `metrics-server` is included helm will fail if the metrics-server is not yet ready. Check/wait with;
-```
-kubectl get apiservice v1beta1.metrics.k8s.io -o json | jq -r .status.conditions[].status 2>&1 | grep -q True
-kubectl wait -A --timeout=150s --for condition=Ready --all pods
-```
-
-* K8s images >=1.18 *requires* an `xcluster` version >=v3.0.0. This because K8s v1.18 must have "hugetlb" enabled in the kernel.
+* K8s images >= v1.24.0 are build with Ubuntu 22.04 as base. Earlier with Ubuntu 20.04
 
 # Usage
 
