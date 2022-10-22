@@ -42,14 +42,9 @@ N/A
 
 ## Images for supported K8s versions
 
-**NOTE**; Images for K8s >=v1.24.0 are based on Ubuntu 22.04
+* [hd-k8s-v1.25.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.25.3.img.xz)
+* [hd-k8s-xcluster-v1.25.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.25.3.img.xz)
 
-* [hd-k8s-v1.25.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.25.0.img.xz)
-* [hd-k8s-xcluster-v1.25.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.25.0.img.xz)
-* [hd-k8s-v1.24.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.24.4.img.xz)
-* [hd-k8s-xcluster-v1.24.4.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.24.4.img.xz)
-* [hd-k8s-v1.23.8.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.23.8.img.xz)
-* [hd-k8s-xcluster-v1.23.8.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.23.8.img.xz)
 
 
 
