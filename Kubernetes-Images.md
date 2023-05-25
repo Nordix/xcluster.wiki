@@ -42,6 +42,8 @@ N/A
 
 ## Images for supported K8s versions
 
+* [hd-k8s-v1.27.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.27.1.img.xz)
+* [hd-k8s-xcluster-v1.27.1.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.27.1.img.xz)
 * [hd-k8s-v1.26.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.26.0.img.xz)
 * [hd-k8s-xcluster-v1.26.0.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-xcluster-v1.26.0.img.xz)
 * [hd-k8s-v1.25.3.img.xz](https://artifactory.nordix.org/artifactory/cloud-native/xcluster/images/hd-k8s-v1.25.3.img.xz)
