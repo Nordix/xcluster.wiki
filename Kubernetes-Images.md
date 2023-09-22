@@ -18,14 +18,15 @@ xc mkcdrom; xc start
 
 # Kubernetes images
 
-There a two variations;
-
 * hd-k8s-(ver).img.xz
+
+This includes xcluster-internal CNI plugin (k8s-cni-bridge) and works out of the box. The default CNI plugin is suppressed if another CNI plugin is explicitly specified using the CNI_INFO environment variable.
+
+### Deprecated hd-k8s-xcluster
+
 * hd-k8s-xcluster-(ver).img.xz
 
-The first include the xcluster-internal CNI-plugin. It works out-of-the-box but you can't specify another CNI-plugin.
-
-The second used [ovl/k8s-xcluster](https://github.com/Nordix/xcluster/tree/master/ovl/k8s-xcluster) where the "master" is not a part of the cluster. Here the CNI-plugin is not included and must be specified.
+This used the now retired [ovl/k8s-xcluster](https://github.com/Nordix/xcluster/tree/master/ovl/k8s-xcluster) where the "master" is not a part of the cluster. Here the CNI-plugin is not included and must be specified.
 
 ### Snap-shot images
 
